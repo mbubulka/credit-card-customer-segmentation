@@ -1,0 +1,41 @@
+CLUSTERING ANALYSIS SUMMARY
+==================================================
+
+DATA INFORMATION:
+Number of samples: 8950
+Number of features: 17
+Features used: BALANCE, BALANCE_FREQUENCY, PURCHASES, ONEOFF_PURCHASES, INSTALLMENTS_PURCHASES, CASH_ADVANCE, PURCHASES_FREQUENCY, ONEOFF_PURCHASES_FREQUENCY, PURCHASES_INSTALLMENTS_FREQUENCY, CASH_ADVANCE_FREQUENCY, CASH_ADVANCE_TRX, PURCHASES_TRX, CREDIT_LIMIT, PAYMENTS, MINIMUM_PAYMENTS, PRC_FULL_PAYMENT, TENURE
+
+PREPROCESSING:
+Scaling method: standard
+Missing values handled: True
+
+CLUSTERING RESULTS:
+
+KMEANS:
+  Number of clusters: 5
+  Inertia: 91490.50
+
+DBSCAN:
+  Number of clusters: 36
+  Noise points: 6624
+
+HIERARCHICAL:
+  Number of clusters: 5
+
+EVALUATION METRICS:
+
+KMEANS:
+  Silhouette Score: 0.193
+  Calinski-Harabasz Score: 1482.67
+  Cluster sizes: {0: 3910, 1: 1385, 2: 85, 3: 2415, 4: 1155}
+
+DBSCAN:
+  Silhouette Score: -0.466
+  Calinski-Harabasz Score: 18.19
+  Cluster sizes: {-1: 6624, 0: 1951, 1: 8, 2: 34, 3: 11, 4: 6, 5: 9, 6: 13, 7: 23, 8: 14, 9: 8, 10: 60, 11: 7, 12: 8, 13: 6, 14: 23, 15: 30, 16: 5, 17: 7, 18: 5, 19: 7, 20: 5, 21: 9, 22: 5, 23: 6, 24: 5, 25: 5, 26: 8, 27: 7, 28: 5, 29: 10, 30: 5, 31: 5, 32: 4, 33: 3, 34: 4, 35: 5}
+
+HIERARCHICAL:
+  Silhouette Score: 0.176
+  Calinski-Harabasz Score: 1140.56
+  Cluster sizes: {0: 4093, 1: 300, 2: 1194, 3: 2581, 4: 782}
